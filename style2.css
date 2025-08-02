@@ -1,0 +1,150 @@
+@charset "utf-8";
+body {
+  color: #222;
+  font-family: "Montserrat", "Noto Sans JP", sans-serif;
+}
+p {
+  letter-spacing: 0.08em;
+  line-height: 1.8;
+}
+
+header {
+  background-color: #8B7452;
+  margin-bottom: 10px;
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .logo {
+    display: flex;
+    img {
+      display: block;
+      height: 60px;
+    }
+  }
+  nav {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+    }
+    a {
+      font-size: 14px;
+      font-weight: 400;
+      &:hover {
+        color: #6A9631;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-inline: 40px;
+}
+
+main {
+  .main-section {
+    padding: 80px 0 100px;
+    .heading-group {
+      text-align: center;
+      margin: 0 0 60px;
+      h2 {
+        color: #8B7452;
+        font-size: 40px;
+        font-weight: 700;
+      }
+      span {
+        color: #222;
+        font-size: 14px;
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        display: block;
+        margin-top: 10px;
+      }
+      &::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 4px;
+        background-color: #6A9631;
+        border-radius: 4px;
+        margin: 30px auto 0;
+      }
+    }
+  }
+}
+
+.famous {
+  background-color: #F3F1EE;
+}
+
+.famous-list {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  max-width: 1020;
+  margin: auto;
+  padding: 30px;
+}
+
+.famous-list img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+li {
+  list-style: none;
+}
+
+footer{
+  color: #fff;
+  background-color: #8B7452;
+  padding: 40px 20px 20px;
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  .logo {
+    display: flex;
+    img {
+      display: block;
+      height: 60px;
+    }
+  }
+  ul {
+    display: flex;
+    gap: 40px;
+    a {
+      font-size: 13px;
+    }
+  }
+  .copyright {
+    font-size: 12px;
+  }
+}
+
+#loading
+{
+  transition: all 1s;
+  background-color: #ddd;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+}
+
+.spinner
+{
+  width: 200px;
+  height: 200px;
+}
+
+.loaded
+{
+  opacity: 0;
+  visibility: hidden;
+}
